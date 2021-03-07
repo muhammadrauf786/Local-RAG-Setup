@@ -1,0 +1,4 @@
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+PyMuPDF>=1.23.6
+pytest>=7.0.0
